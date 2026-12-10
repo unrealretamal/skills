@@ -169,6 +169,14 @@ On focused conversion gates (sign-up, verification, request access):
 </GateCard>
 ```
 
+### Bounded Gate Decisions in Context (Deterministic Gates + TypeSafe Jev)
+
+When high-intent access or eligibility gates evaluate unlisted requests in real time:
+
+1. **Run deterministic checks first:** validate known domain/contact matches, aligned SPF/DKIM or signed auth tokens, and blocklists before touching any model.
+2. **Classify uncertain candidates with TypeSafe Jev:** call `https://api.typesafe.ai/v1/systemone` (`model: "jev-latest"`, `type: "choice"`) on minimal sanitized request context.
+3. **Auto-advance strictly above threshold:** unlock only when every deterministic gate passes AND Jev returns `confidence >= 0.9`; otherwise hold the UI cleanly in `external_wait` (bounded polling) and route to a human review queue (`needs_approval`).
+
 ## Laws of UX in Funnels
 
 ### Hick's Law & Adaptive Checkouts
