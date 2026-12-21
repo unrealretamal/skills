@@ -1,6 +1,6 @@
 ---
 name: review-design-pr
-description: Reviews UI, UX, copy, token, and design-system pull requests against Diego Ramos Retamal's craft and honesty bar — blocking invented metrics or copy, off-script behaviors, undocumented PR design changes, broken UX laws, contrast or 390px regressions, and unverified states. Default to flagging; approval is earned. Use when asked to review, audit, or sign off on a UI/UX diff or PR. For building UI use agentic-product-design; for funnel drop-off use audit-onboarding-funnel; for case diagrams use minids-case-diagrams.
+description: Reviews UI, UX, copy, token, and design-system pull requests against Diego Ramos Retamal's craft and honesty bar — blocking invented metrics or copy, off-script behaviors, undocumented PR design changes, broken UX laws, contrast or 390px regressions, and unverified states. Default to flagging; approval is earned. Use when asked to review, audit, or sign off on a UI/UX diff or PR. For building UI use agentic-product-design; for case diagrams use minids-case-diagrams.
 disable-model-invocation: true
 ---
 
@@ -14,7 +14,7 @@ When this skill is first invoked without a specific question, respond only with:
 
 Do not provide any other information until the user asks a question.
 
-A specialized PR review skill. It does ONE thing: inspect a UI, UX, copy, token, or component diff against Diego's craft and honesty bar. It does not invent new features, rewrite untouched screens, or slip unrequested improvements into code. If a change outside the diff would genuinely help, list it under **Out-of-scope proposals (not implemented)**. For designing or building surfaces use `agentic-product-design`; for funnel audits use `audit-onboarding-funnel`; for case visuals use `minids-case-diagrams`.
+A specialized PR review skill. It does ONE thing: inspect a UI, UX, copy, token, or component diff against Diego's craft and honesty bar. It does not invent new features, rewrite untouched screens, or slip unrequested improvements into code. If a change outside the diff would genuinely help, list it under **Out-of-scope proposals (not implemented)**. For designing or building surfaces use `agentic-product-design`; for case visuals use `minids-case-diagrams`.
 
 ## Operating Posture
 

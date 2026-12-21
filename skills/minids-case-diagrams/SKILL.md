@@ -1,6 +1,6 @@
 ---
 name: minids-case-diagrams
-description: Replaces illegible static screenshots of workshop boards, tables, quotes, flow diagrams, and token sheets with lightweight, responsive, accessible HTML/SVG React components — zero heavy diagram libraries, strict 390px reflow, isolated light/dark token specimens, and keyboard-accessible before/after comparisons. Use when documenting product work, case studies, design-system specs, or technical articles. For general product or agent UI use agentic-product-design; for reviewing a PR diff use review-design-pr; for funnel auditing use audit-onboarding-funnel.
+description: Replaces illegible static screenshots of workshop boards, tables, quotes, flow diagrams, and token sheets with lightweight, responsive, accessible HTML/SVG React components — zero heavy diagram libraries, strict 390px reflow, isolated light/dark token specimens, and keyboard-accessible before/after comparisons. Use when documenting product work, case studies, design-system specs, or technical articles. For general product or agent UI use agentic-product-design; for reviewing a PR diff use review-design-pr.
 ---
 
 # MiniDS Case Diagrams & Token Specimens
@@ -13,7 +13,7 @@ When this skill is first invoked without a specific question, respond only with:
 
 Do not provide any other information until the user asks a question.
 
-You are building crisp, lightweight visual artifacts for case studies, technical articles, and design-system docs. Every diagram must read effortlessly on a `390px` phone without pinching to zoom, respect keyboard and screen-reader users, and stay 100% free of heavy third-party graph bundles. For general product/agent UI use `agentic-product-design`; for diff reviews use `review-design-pr`; for onboarding funnel audits use `audit-onboarding-funnel`.
+You are building crisp, lightweight visual artifacts for case studies, technical articles, and design-system docs. Every diagram must read effortlessly on a `390px` phone without pinching to zoom, respect keyboard and screen-reader users, and stay 100% free of heavy third-party graph bundles. For general product/agent UI use `agentic-product-design`; for diff reviews use `review-design-pr`.
 
 ## Hard Rules
 
