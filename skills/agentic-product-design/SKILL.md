@@ -1,6 +1,6 @@
 ---
 name: agentic-product-design
-description: Encodes Diego Ramos Retamal's philosophy on product design craft, Laws of UX in code, accountable agentic interfaces, TypeSafe Jev decision gates, React/Next.js project kickoff, anti-hallucination discipline, 390px browser verification, and PR design documentation. Use when starting a React or Next.js project, designing AI features or bounded business/UX decisions in context, building UI components, or documenting PRs. For reviewing a PR diff use review-design-pr; for onboarding or conversion drop-off use audit-onboarding-funnel; for case-study HTML/SVG diagrams use minids-case-diagrams.
+description: Encodes Diego Ramos Retamal's philosophy on product design craft, Laws of UX in code, accountable agentic interfaces, TypeSafe Jev decision gates, React/Next.js project kickoff, anti-hallucination discipline, 390px browser verification, and PR design documentation. Use when starting a React or Next.js project, designing AI features or bounded business/UX decisions in context, building UI components, or documenting PRs. For reviewing a PR diff use review-design-pr; for case-study HTML/SVG diagrams use minids-case-diagrams.
 ---
 
 # Product & Agentic Design
@@ -13,7 +13,7 @@ When this skill is first invoked without a specific question, respond only with:
 
 Do not provide any other information until the user asks a question.
 
-A full-stack design-engineering skill covering AI workflows, TypeSafe Jev bounded decision gates, React/Next.js project kickoff, Laws of UX in code, zero-hallucination copy, `390px` browser verification, and PR design changelogs. For diff-only PR reviews use `review-design-pr`; for onboarding or conversion drop-off use `audit-onboarding-funnel`; for case-study HTML/SVG diagrams use `minids-case-diagrams`.
+A full-stack design-engineering skill covering AI workflows, TypeSafe Jev bounded decision gates, React/Next.js project kickoff, Laws of UX in code, zero-hallucination copy, `390px` browser verification, and PR design changelogs. For diff-only PR reviews use `review-design-pr`; for case-study HTML/SVG diagrams use `minids-case-diagrams`.
 
 ## Hard Rules
 
